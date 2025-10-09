@@ -22,7 +22,7 @@ getgenv().pvbConfig = {
     SELL_PLANT_DELAY = 30,
 
     -- Webhook
-    BRAINROT_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1286601971222057041/eHFpszhwYX5HgumKF4N8yQFiEACncjWsQj7wN8RBs3FKOtlDSb-UwrB-XNR8B5AvGBzY",
+    BRAINROT_WEBHOOK_URL = "https://discord.com/api/webhooks/1425780113122922609/OJcGdW-XwdCMKhsTKz7AewaCMLpfma7gCU6RtGlYMQIGZS3_jYd-ENWvjqMJ8LoCVhWo",
     DISCORD_ID = "lucky-pvb",
     NOTIFY_RARITY = {},
     NOTIFY_MONEY_PER_SECOND = 10000,
@@ -33,3 +33,4 @@ getgenv().pvbConfig = {
 }
 
 loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/fb22292fbed43e6aeb163a93df81a968.lua"))()
+
